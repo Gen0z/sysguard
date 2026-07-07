@@ -1,0 +1,21 @@
+{
+  "thresholds": {
+    "cpu_percent": 80.0,
+    "mem_percent": 85.0,
+    "disk_percent": 90.0
+  },
+  "services": [
+    "nginx",
+    "mysql",
+    "php8.2-fpm"
+  ],
+  "mysql": {
+    "enabled": true,
+    "user": "backup_user",
+    "password": "ganti_dengan_password_aman",
+    "database": "nama_database",
+    "backup_dir": "./backups",
+    "keep_latest": 7
+  },
+  "log_file": "sysguard.log"
+}
